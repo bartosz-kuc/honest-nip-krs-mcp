@@ -1,5 +1,7 @@
 # honest-nip-krs-mcp
 
+[![bartosz-kuc/honest-nip-krs-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-nip-krs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-nip-krs-mcp)
+
 MCP server for Polish company registries. Look up any Polish company by **NIP** (tax id) or **KRS** (court registry number) from Claude Code, Claude Desktop, or any MCP-compatible AI client.
 
 Uses two public government APIs — **no authentication required**. Data flows only between your machine and the official Polish government endpoints (Ministry of Finance + Ministry of Justice).

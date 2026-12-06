@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """nip-krs-mcp — MCP server for Polish company registries.
 
 Wraps two public Polish APIs (no authentication required):

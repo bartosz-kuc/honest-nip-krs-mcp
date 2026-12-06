@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """Offline tests for the sole-trader data minimisation in lookup_by_nip.
 
 Run: python tests/test_privacy.py   (or: python -m pytest tests)

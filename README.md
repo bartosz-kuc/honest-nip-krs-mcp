@@ -1,5 +1,7 @@
 # honest-nip-krs-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-nip-krs-mcp -->
+
 [![bartosz-kuc/honest-nip-krs-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-nip-krs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-nip-krs-mcp)
 
 MCP server for Polish company registries. Look up any Polish company by **NIP** (tax id) or **KRS** (court registry number) from Claude Code, Claude Desktop, or any MCP-compatible AI client.
@@ -64,6 +66,29 @@ Or with Claude Desktop — edit `claude_desktop_config.json`:
 ```
 
 Tools appear as `mcp__pl-registries__lookup_by_nip` etc.
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-nip-krs-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add nip-krs -- uvx honest-nip-krs-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "nip-krs": {
+      "command": "uvx",
+      "args": ["honest-nip-krs-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-nip-krs-mcp` works too; it installs the `honest-nip-krs-mcp` command.
 
 ## Example usage
 

@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "nip-krs-mcp"
+name = "honest-nip-krs-mcp"
 version = "0.2.0"
 description = "Local MCP server for Polish company registries — Biała Lista (VAT) by NIP, bank-account check, and KRS by KRS number. Sole-trader data minimised (GDPR)."
 readme = "README.md"
@@ -33,14 +33,15 @@ Repository = "https://github.com/bartosz-kuc/honest-nip-krs-mcp"
 Issues = "https://github.com/bartosz-kuc/honest-nip-krs-mcp/issues"
 
 [project.scripts]
-nip-krs-mcp = "nip_krs_mcp:sync_main"
+honest-nip-krs-mcp = "honest_nip_krs_mcp:sync_main"
+nip-krs-mcp = "honest_nip_krs_mcp:sync_main"
 
 [tool.hatch.build.targets.wheel]
 sources = ["."]
 only-include = ["server.py"]
 
 [tool.hatch.build.targets.wheel.force-include]
-"server.py" = "nip_krs_mcp.py"
+"server.py" = "honest_nip_krs_mcp.py"
 
 [tool.hatch.build.targets.sdist]
 include = ["server.py", "README.md", "LICENSE", "SECURITY.md", "pyproject.toml"]

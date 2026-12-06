@@ -1,10 +1,23 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "nip-krs-mcp",
-  "description": "Local MCP server for Polish company registries — Biała Lista (VAT) by NIP and KRS by KRS number.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bartosz-kuc/honest-nip-krs-mcp",
+  "title": "Polish Company Registries (NIP, KRS)",
+  "description": "Local MCP server for Polish company registries: VAT white list by NIP, bank accounts and KRS.",
   "repository": {
     "url": "https://github.com/bartosz-kuc/honest-nip-krs-mcp",
     "source": "github"
   },
-  "version": "0.2.0"
+  "websiteUrl": "https://github.com/bartosz-kuc/honest-nip-krs-mcp",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "honest-nip-krs-mcp",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
 }
